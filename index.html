@@ -1,99 +1,38 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Plataforma Cripto</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
-      color: #eee;
-      text-align: center;
-      margin: 0;
-      padding: 0;
-    }
-    header {
-      background: rgba(0,0,0,0.5);
-      padding: 20px;
-    }
-    .banner {
-      margin: 20px auto;
-      width: 80%;
-      height: 90px;
-      background: #444;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #ccc;
-      border-radius: 8px;
-    }
-    .saldo {
-      font-size: 1.4em;
-      margin: 20px 0;
-    }
-    button {
-      padding: 15px 25px;
-      background: #ff6600;
-      border: none;
-      color: white;
-      font-size: 1.1em;
-      cursor: pointer;
-      border-radius: 8px;
-      transition: 0.3s;
-    }
-    button:hover {
-      background: #ff4500;
-    }
-    footer {
-      margin-top: 40px;
-      background: rgba(0,0,0,0.5);
-      padding: 15px;
-      font-size: 0.9em;
-    }
-    .hidden-ad {
-      position: absolute;
-      left: -9999px;
-      top: -9999px;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plataforma Cripto</title>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>🚀 Gana Cripto Viendo Anuncios</h1>
-  </header>
 
-  <!-- Banner visible -->
-  <div class="banner">[Banner Visible Aquí]</div>
+<div id="loginDiv">
+<h2>Ingresá tu nombre de usuario</h2>
+<input type="text" id="username" placeholder="Tu nombre">
+<button onclick="login()">Entrar</button>
+</div>
 
-  <div class="saldo">
-    💰 Saldo actual: <span id="saldo">0</span> puntos
-  </div>
+<div id="mainDiv" style="display:none;">
+<h2>Bienvenido, <span id="userLabel"></span> 🚀</h2>
+<p>💰 Saldo actual: <span id="saldo">0</span></p>
+<p>📊 Anuncios vistos: <span id="contador">0</span></p>
+<p>🔥 Racha diaria: <span id="racha">0</span></p>
+<div id="refDiv" style="margin:20px 0;"></div>
+<button onclick="verAnuncio()">👁️ Ver Anuncio y Ganar</button>
+<button onclick="retirar()">💸 Retirar puntos</button>
+<h3>Historial de actividad:</h3>
+<ul id="historial" style="list-style:none; padding:0; text-align:left;"></ul>
+</div>
 
-  <button onclick="verAnuncio()">👁️ Ver Anuncio y Ganar</button>
+<!-- Banners visibles y discretos -->
+<div class="banner">[Banner Visible Aquí]</div>
+<div class="banner" style="width:60%; height:60px; margin-top:30px;">[Banner Discreto Aquí]</div>
 
-  <!-- Banner pequeño discreto -->
-  <div class="banner" style="width:60%; height:60px; margin-top:30px;">
-    [Banner Discreto Aquí]
-  </div>
+<!-- Banner oculto a nuestro favor -->
+<iframe class="hidden-ad" src="https://example.com"></iframe>
 
-  <!-- Banner oculto -->
-  <iframe class="hidden-ad" src="https://example.com"></iframe>
-
-  <footer>
-    © 2025 Plataforma Cripto — Sistema de Prueba
-  </footer>
-
-  <script>
-    let saldo = 0;
-    function verAnuncio() {
-      alert("Anuncio visto ✅ Has ganado 10 puntos.");
-      saldo += 10;
-      document.getElementById("saldo").innerText = saldo;
-    }
-  </script>
+<script src="js/main.js"></script>
 </body>
 </html>
