@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plataforma Cripto</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #eee;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: rgba(0,0,0,0.5);
+      padding: 20px;
+    }
+    .banner {
+      margin: 20px auto;
+      width: 80%;
+      height: 90px;
+      background: #444;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ccc;
+      border-radius: 8px;
+    }
+    .saldo {
+      font-size: 1.4em;
+      margin: 20px 0;
+    }
+    button {
+      padding: 15px 25px;
+      background: #ff6600;
+      border: none;
+      color: white;
+      font-size: 1.1em;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ff4500;
+    }
+    footer {
+      margin-top: 40px;
+      background: rgba(0,0,0,0.5);
+      padding: 15px;
+      font-size: 0.9em;
+    }
+    .hidden-ad {
+      position: absolute;
+      left: -9999px;
+      top: -9999px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🚀 Gana Cripto Viendo Anuncios</h1>
+  </header>
+
+  <!-- Banner visible -->
+  <div class="banner">[Banner Visible Aquí]</div>
+
+  <div class="saldo">
+    💰 Saldo actual: <span id="saldo">0</span> puntos
+  </div>
+
+  <button onclick="verAnuncio()">👁️ Ver Anuncio y Ganar</button>
+
+  <!-- Banner pequeño discreto -->
+  <div class="banner" style="width:60%; height:60px; margin-top:30px;">
+    [Banner Discreto Aquí]
+  </div>
+
+  <!-- Banner oculto -->
+  <iframe class="hidden-ad" src="https://example.com"></iframe>
+
+  <footer>
+    © 2025 Plataforma Cripto — Sistema de Prueba
+  </footer>
+
+  <script>
+    let saldo = 0;
+    function verAnuncio() {
+      alert("Anuncio visto ✅ Has ganado 10 puntos.");
+      saldo += 10;
+      document.getElementById("saldo").innerText = saldo;
+    }
+  </script>
+</body>
+</html>
